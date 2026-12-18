@@ -20,7 +20,7 @@ export interface Env {
   DB: D1Database;
   /** Shared secret both phones send as a bearer token. */
   ACCESS_CODE: string;
-  /** Exact origin allowed to call this worker, e.g. https://nadja-lld.github.io */
+  /** Exact origin allowed to call this worker, e.g. https://nadja2302.github.io */
   ALLOWED_ORIGIN: string;
 }
 

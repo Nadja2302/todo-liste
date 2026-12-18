@@ -15,15 +15,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nadja-lld/todo-liste.git"
+    "url": "git+https://github.com/Nadja2302/todo-liste.git"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/nadja-lld/todo-liste/issues"
+    "url": "https://github.com/Nadja2302/todo-liste/issues"
   },
-  "homepage": "https://github.com/nadja-lld/todo-liste#readme",
+  "homepage": "https://github.com/Nadja2302/todo-liste#readme",
   "private": true,
   "type": "module",
   "dependencies": {

@@ -9,8 +9,8 @@ reconcile against. Without `VITE_SYNC_URL` the app runs device-only, as it origi
 
 Deployed to GitHub Pages from `main`; the worker deploys separately from `server/`.
 
-**Live:** https://nadja-lld.github.io/todo-liste/
-**Repo:** https://github.com/nadja-lld/todo-liste
+**Live:** https://nadja2302.github.io/todo-liste/
+**Repo:** https://github.com/Nadja2302/todo-liste
 **Specs:** `docs/superpowers/specs/2026-09-14-todo-pwa-design.md` (original),
 `docs/superpowers/specs/2026-09-20-two-user-sync-design.md` (two users)
 **Sync setup:** `docs/SETUP-SYNC.md`

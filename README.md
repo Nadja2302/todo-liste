@@ -7,7 +7,7 @@ Die App arbeitet offline-first — sie liest und schreibt den lokalen Browser-Sp
 gleicht im Hintergrund mit einem gemeinsamen Dokument ab. Ohne konfigurierten Abgleich
 läuft sie unverändert nur auf dem Gerät.
 
-**Live:** https://nadja-lld.github.io/todo-liste/
+**Live:** https://nadja2302.github.io/todo-liste/
 
 ## Funktionen
 

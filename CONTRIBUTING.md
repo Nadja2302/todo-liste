@@ -3,7 +3,7 @@
 ## Development Setup
 
 ```bash
-git clone https://github.com/nadja-lld/todo-liste.git
+git clone https://github.com/Nadja2302/todo-liste.git
 cd todo-liste
 make install
 make run

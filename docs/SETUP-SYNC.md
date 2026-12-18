@@ -86,7 +86,7 @@ starten), damit die App mit gesetzter `SYNC_URL` neu gebaut wird.
 
 ## 6. Auf beiden Handys
 
-1. https://nadja-lld.github.io/todo-liste/ in Safari öffnen
+1. https://nadja2302.github.io/todo-liste/ in Safari öffnen
 2. Teilen → „Zum Home-Bildschirm"
 3. App starten: sie fragt nach dem Zugangscode und danach, wer man ist
 4. Auf dem zweiten Handy dasselbe, aber die **andere** Person wählen
