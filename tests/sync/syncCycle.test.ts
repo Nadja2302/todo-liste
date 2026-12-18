@@ -67,8 +67,12 @@ describe("runSyncCycle merging", () => {
 
   it("canonicalises a stored document once and then goes quiet", async () => {
     const twoTasks = withTask(withTask(base(), "Eins"), "Zwei");
-    // A document stored before the ordering rule existed.
-    const shared: AppState = { ...twoTasks, tasks: [...twoTasks.tasks].reverse() };
+    // A document stored before the ordering rule existed. Ids are random, so
+    // sort them descending to be sure the stored order is not already canonical.
+    const shared: AppState = {
+      ...twoTasks,
+      tasks: [...twoTasks.tasks].sort((x, y) => (x.id < y.id ? 1 : -1)),
+    };
     // First pass: the stored document predates the canonical ordering, so one
     // write is expected to bring it in line.
     const first = client({
