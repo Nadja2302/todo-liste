@@ -11,7 +11,8 @@
 
 **Bitte KEINE öffentlichen Issues für Sicherheitslücken erstellen.**
 
-1. Sende eine E-Mail an nadja.staudt@googlemail.com
+1. Melde sie privat über GitHub: Reiter **Security** → **Report a vulnerability**
+   (https://github.com/Nadja2302/todo-liste/security/advisories/new)
 2. Beschreibe die Schwachstelle mit Reproduktionsschritten
 3. Wir bestätigen den Eingang innerhalb von 48 Stunden
 4. Kritische Fixes innerhalb von 7 Tagen
